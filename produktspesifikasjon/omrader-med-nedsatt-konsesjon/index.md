@@ -39,15 +39,15 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 **Tidsmessig utstrekning**:
 
 - **Tidsperiode**:
-  - **Fra**: 2025-12-11
-  - **Til**: 2025-12-11
+  - **Fra**: 11.12.2025
+  - **Til**: 11.12.2025
 
 ## Om spesifikasjonen
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 2025-12-11<br>
-> **Endret dato:** 2025-12-11<br>
+> **Opprettet dato:** <br>
+> **Endret dato:** 25.11.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
@@ -89,41 +89,41 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### V1
+### Datamodell for OGC API
 
 **Nivå**: dataset
 
 **Nivåbeskrivelse**: OGC API-Features fra Landbruksdirektoratet
 
-### Bopliktsområder_filleveranse
+### Bopliktsområder multiflate
 
 **Nivå**: dataset
 
-**Nivåbeskrivelse**: Fillleveranser i form av GPKG og GeJson
+**Nivåbeskrivelse**: Fillleveranser til innlesing i form av GPKG og GeoJSON eller GML
 
 ## Datainnhold og struktur
 
 
 
-### Datamodell - V1
+### Datamodell - Datamodell for OGC API
 
 
 
-<a href="v1/v1_feature_catalogue.png" title="Klikk for stor visning"><img src="v1/v1_feature_catalogue.png" alt="Datamodell V1" style="max-width: 100%; height: auto;" /></a>
+<a href="datamodell-for-ogc-api/datamodell-for-ogc-api_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-for-ogc-api/datamodell-for-ogc-api_feature_catalogue.png" alt="Datamodell Datamodell for OGC API" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "V1" (diagram per pakke og objektkatalog)](v1/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Datamodell for OGC API" (diagram per pakke og objektkatalog)](datamodell-for-ogc-api/objektkatalog.html)
 
-### Datamodell - Bopliktsområder_filleveranse
-
-
-
-<a href="bopliktsomrader-filleveranse/bopliktsomrader-filleveranse_feature_catalogue.png" title="Klikk for stor visning"><img src="bopliktsomrader-filleveranse/bopliktsomrader-filleveranse_feature_catalogue.png" alt="Datamodell Bopliktsområder_filleveranse" style="max-width: 100%; height: auto;" /></a>
+### Datamodell - Bopliktsområder multiflate
 
 
 
-➡️ [Se full datamodell for omfang "Bopliktsområder_filleveranse" (diagram per pakke og objektkatalog)](bopliktsomrader-filleveranse/objektkatalog.html)
+<a href="bopliktsomrader-multiflate/bopliktsomrader-multiflate_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" title="Klikk for stor visning"><img src="bopliktsomrader-multiflate/bopliktsomrader-multiflate_diagram_Hoveddiagram_Bopliktomr_der_20260101.png" alt="Datamodell Bopliktsområder multiflate" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "Bopliktsområder multiflate" (diagram per pakke og objektkatalog)](bopliktsomrader-multiflate/objektkatalog.html)
 
 ## Datakvalitet
 
@@ -143,8 +143,12 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 | --- | --- | --- | --- | --- |
 | OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features |  | landsfiler |
 | GeoPackage: bopliktsomrader-filleveranse | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-filleveranse/bopliktsomrader-filleveranse.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: bopliktsomrader-multiflate | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-multiflate/bopliktsomrader-multiflate.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: datamodell-for-ogc-api | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/datamodell-for-ogc-api.gpkg) | Nedlasting | GPKG |  |
 | GeoPackage: v1 | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/v1/v1.gpkg) | Nedlasting | GPKG |  |
 | JSON Schema: bopliktsomrader-filleveranse | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-filleveranse/schema/jsonschema/INPUT/bopliktsomraderfilleveranse/bopliktsomrader-filleveranse.json) | Nedlasting | JSON Schema |  |
+| JSON Schema: bopliktsomrader-multiflate | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-multiflate/schema/jsonschema/INPUT/bopliktsomradermultiflate/bopliktsomrader-multiflate.json) | Nedlasting | JSON Schema |  |
+| JSON Schema: datamodell-for-ogc-api | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/schema/jsonschema/INPUT/datamodellforogcapi/datamodell-for-ogc-api.json) | Nedlasting | JSON Schema |  |
 | JSON Schema: v1 | [Lenke](https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/v1/schema/jsonschema/INPUT/v1/v1.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
@@ -153,7 +157,7 @@ Områder med nedsatt konsesjon er en del av de egenskaper knyttet til en eiendom
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 2026-11-17
+**Metadatadato**: 17.11.2026
 
 **språk**: nor
 

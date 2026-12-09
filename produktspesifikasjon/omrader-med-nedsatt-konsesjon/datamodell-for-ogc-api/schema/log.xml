@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><ShapeChangeResult xmlns="http://www.interactive-instruments.de/ShapeChange/Result" xmlns:r="http://www.interactive-instruments.de/ShapeChange/Result" config="/home/runner/work/ps_demo/ps_demo/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/schema/shapechange-config.xml" end="Wed Dec 09 08:34:52 UTC 2026" resultCode="0" start="Wed Dec 09 08:34:47 UTC 2026" version="4.0.0">
+  <Messages>
+    <ProcessFlowInfo message="---------- Semantic validation of ShapeChange configuration: START ----------"/>
+    <Info message="Validating input parameters."/>
+    <Info message="Validation of input parameters completed."/>
+    <Info message="Validating log parameters."/>
+    <Info message="Validation of log parameters completed."/>
+    <ProcessFlowInfo message="--- Validating target with @class 'de.interactive_instruments.shapechange.core.target.json.JsonSchemaTarget' and @inputs 'INPUT' ..."/>
+    <ProcessFlowInfo message="---------- Semantic validation of ShapeChange configuration: COMPLETE ----------"/>
+    <ProcessFlowInfo message="Application schema found, package name: 'datamodell-for-ogc-api', target namespace: 'https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/1.0'"/>
+    <ProcessFlowInfo message="Now processing target 'JSON Schema' for input 'INPUT'."/>
+    <Warning message="JSON Schema definition for type 'Object' could not be identified. No map entry is defined for the type, and the type was not found in the model. No type restriction is created for properties with this type as value type."/>
+    <Warning message="Value type 'GM_Object' of primary geometry property 'geometry' is not one of the GeoJSON compatible geometry types defined via target parameter geoJsonCompatibleGeometryTypes. No restriction will be encoded for the &quot;geometry&quot; member.">
+      <Detail message="Context: property 'datamodell-for-ogc-api::Bopliktområde::geometry'"/>
+    </Warning>
+    <ProcessFlowInfo message="Executed target class 'de.interactive_instruments.shapechange.core.target.json.JsonSchemaTarget' for input ID: 'INPUT'.&#10;-------------------------------------------------"/>
+  </Messages>
+  <Results>
+    <Result href="file:/home/runner/work/ps_demo/ps_demo/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/schema/jsonschema/INPUT/datamodellforogcapi/datamodell-for-ogc-api.json" target="JSON Schema">datamodell-for-ogc-api.json</Result>
+  </Results>
+</ShapeChangeResult>
