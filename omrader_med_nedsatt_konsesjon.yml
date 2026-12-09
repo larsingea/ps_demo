@@ -11,6 +11,6 @@ scopes:
 - name: Bopliktsområder_filleveranse
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_Innlesing_20260101.xml
   generator: xmi
-  description: Fillleveranser i form av GPKG og GeJson
+  description: Fillleveranser i form av GPKG og GeoJSON
   package: EAPK_9BA2BD72_23AA_4538_BC50_65E4CFE07271
   package_name: Bopliktområder innlesing
