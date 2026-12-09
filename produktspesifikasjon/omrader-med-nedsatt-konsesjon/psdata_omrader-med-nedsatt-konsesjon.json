@@ -105,16 +105,16 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "V1",
+        "scopeIdentification": "Datamodell for OGC API",
         "level": "dataset",
         "levelDescription": "OGC API-Features fra Landbruksdirektoratet"
       }
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Bopliktsområder_filleveranse",
+        "scopeIdentification": "Bopliktsområder multiflate",
         "level": "dataset",
-        "levelDescription": "Fillleveranser i form av GPKG og GeJson"
+        "levelDescription": "Fillleveranser til innlesing i form av GPKG og GeoJSON eller GML"
       }
     }
   ],
@@ -170,6 +170,44 @@
     {
       "delivery": {
         "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: bopliktsomrader-multiflate",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-multiflate/bopliktsomrader-multiflate.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "GeoPackage: datamodell-for-ogc-api",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/datamodell-for-ogc-api.gpkg",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "GPKG"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
           "deliveryMediumName": "GeoPackage: v1",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/v1/v1.gpkg",
@@ -192,6 +230,44 @@
           "deliveryMediumName": "JSON Schema: bopliktsomrader-filleveranse",
           "deliveryService": {
             "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-filleveranse/schema/jsonschema/INPUT/bopliktsomraderfilleveranse/bopliktsomrader-filleveranse.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: bopliktsomrader-multiflate",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/bopliktsomrader-multiflate/schema/jsonschema/INPUT/bopliktsomradermultiflate/bopliktsomrader-multiflate.json",
+            "serviceProperty": {
+              "type": "Fil",
+              "value": "Nedlasting"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "JSON Schema"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "JSON Schema: datamodell-for-ogc-api",
+          "deliveryService": {
+            "serviceEndpoint": "https://raw.githubusercontent.com/larsingea/ps_demo/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon/datamodell-for-ogc-api/schema/jsonschema/INPUT/datamodellforogcapi/datamodell-for-ogc-api.json",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -244,21 +320,21 @@
     }
   },
   "chapterAutofill": {
-    "om_spesifikasjonen": 9,
+    "om_spesifikasjonen": 7,
     "om_produktet": 266,
     "formaal": 32,
     "bruksomraade": 62,
-    "omfang": 37,
+    "omfang": 45,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 10,
     "datafangst_og_produksjon": 0,
     "vedlikehold": 2,
     "presentasjon": 0,
-    "leveranse": 35,
+    "leveranse": 63,
     "metadata": 12,
     "tilleggsinformasjon": 97,
-    "datamodell": 507
+    "datamodell": 1191
   },
   "specificationContact": "Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)"
 }
